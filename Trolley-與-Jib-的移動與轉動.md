@@ -18,5 +18,8 @@
 
 * 建立一個計數器(counter)，限制Trolley的移動範圍
 * 在數字達到上限時(如：前進到最遠端後)，使Trolley只能往回走
+<img width="520" src="https://user-images.githubusercontent.com/101856449/166104284-e4edc7c1-dc4e-45cd-a188-f3ba1f43a725.png">
+
+## 完成
 
 
